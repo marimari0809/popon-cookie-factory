@@ -1,7 +1,7 @@
 {
-  "name": "ぽぽんぽのクッキー工場",
-  "short_name": "クッキー工場",
-  "description": "レオパと一緒にクッキーを焼こう！",
+  "name": "ほくろちゃんのクッキー工場",
+  "short_name": "ほくろちゃん工場",
+  "description": "ほくろちゃんと一緒にクッキーを焼こう！",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
