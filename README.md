@@ -23,3 +23,6 @@ iPhoneのホーム画面から遊べる縦画面向けPWAゲームです。
 
 ## 公開
 GitHub PagesのリポジトリにZIP内のファイルを展開し、既存ファイルを置き換えてください。セーブデータは新しい保存キーを使うため、以前のデータとは別に最初から始まります。
+
+
+今回の更新: cookie upgrades and permanent star shop; title screen simplified and 90%に縮小.
